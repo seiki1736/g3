@@ -1,0 +1,72 @@
+body {
+  font-family: Arial, sans-serif;
+  font-size: 23px
+  margin: 0;
+  background: url('vape-background.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+  text-align: left;
+}
+
+header {
+	font-family: Cooper Black;
+  background: rgba(0,33,71, 0.85);
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+  font-size: 48px;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 5px black;
+}
+	
+nav {
+  background: rgba(25,25,112, 0.7);
+  text-align: center;
+  padding: 10px 0;
+   font-size: 13px
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  
+ 
+}
+
+nav a:hover {
+  color: lime;
+  text-decoration: underline;
+}
+
+section {
+  padding: 30px;
+  background: rgba(29,41,81, 0.6);
+  margin: 30px;
+  border-radius: 15px;fill
+}
+
+img {
+  width: 300px;
+  height: auto;
+  border-radius: 10px;
+  margin: 10px;
+  float: right;
+}
+
+video {
+  width: 900px;
+  height: auto;
+  margin: 20px;
+  border-radius: 15px; fill
+
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  color: #ffffff;
+  background:rgba(0,33,71, 0.85)
+}
+
